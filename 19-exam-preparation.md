@@ -185,7 +185,7 @@ A teljes, megjegyzésekkel ellátott megoldás: [`samples/exam-a/index.html`](sa
 
 ![A kész oldal 1100 képpont szélesen](img/exam-a.png)
 
-A kép néhány helyen többet mutat a kértnél: a lábléc sötét, a dobozoknak belső margójuk van, a „Beakadhat.” félkövér. Ezekért nem jár pont, és a hiányuk miatt sem vész el.
+A képek néhány helyen többet mutatnak a kértnél: itt a sötét lábléc és a félkövér „Beakadhat.”, a „C” sornál a piros címsorok. Ezekért nem jár pont, és a hiányuk miatt sem vész el.
 
 ## 19.5. „B” feladatsor: Szárnysuhanás Lepkeház (Bootstrap)
 
@@ -271,8 +271,6 @@ Mappa: [`exam-c`](files/exam-c), benne [`texts.txt`](files/exam-c/texts.txt) és
 | | **Összesen** | **40** |
 
 ![A kész oldal 1100 képpont szélesen](img/exam-c.png)
-
-Itt is van ráadás, amely nem ér pontot: a piros címsorok és címke, a középre zárt szövegek.
 
 ## 19.7. Értékeld magad
 
