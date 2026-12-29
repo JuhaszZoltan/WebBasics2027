@@ -155,7 +155,7 @@ document.querySelector("#minus").addEventListener("click", function () {
 | Négyszer a + gombra kattintasz. | 5 zseton, 1000 Ft. |
 | Tízszer a − gombra. | 1 zseton, 200 Ft: tovább nem csökken. |
 | A `defer` szót törlöd. | A konzolban piros hiba: `Cannot read properties of null`. A program előbb futott le, mint hogy a gombok létrejöttek volna. |
-| A `tokenPrice` nevet egy helyen elrontod. | `… is not defined`, mellette a fájl neve és a sor száma. |
+| A `tokenPrice` nevet a `showCount` függvényben elrontod, és kattintasz egyet. | `… is not defined`, mellette a fájl neve és a sor száma. |
 
 ## 18.4. Sötét mód
 
@@ -198,7 +198,7 @@ Mindhárom feladathoz kész HTML-t kapsz: csak a `script.js` hiányzik mellőle.
 ![Piros gomb, fölötte a „10 kattintás” felirat, alatta a „Megmondtam.” üzenet](img/t18-1.png)
 
 1. Minden kattintás eggyel növeli a számot.
-2. Tíz kattintásnál megjelenik alatta: „Megmondtam.”
+2. Tíz kattintásnál megjelenik alatta: „Megmondtam.” (A feltétel `count > 9` is lehet. A „pontosan tíz” jele a három egyenlőségjel: `count === 10`.)
 3. Húsznál jelenjen meg valami más. Te döntöd el, mi.
 
 ### 18/2. Csocsóbajnokság ★★☆

@@ -38,6 +38,8 @@ nav a {
 }
 ```
 
+A `nav a` szabály a 8. fejezet óta megvan: ezt a két sort **írd hozzá**, a többi sora maradjon.
+
 A listaelemek egymás mellé kerülnek (`inline-block`), a linkek pedig kitöltik őket (`block`), ezért nemcsak a betűre, hanem a körülötte lévő helyre is lehet kattintani.
 
 > **Jó tudni: `display: none` és `visibility: hidden`**

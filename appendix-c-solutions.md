@@ -38,7 +38,7 @@ A „Mit látsz?” és a „Kapott …” részek válaszai, végül a három v
 
 **15. fejezet, Mit látsz?** 400: egymás alatt A, B, C. 800: A és B egymás mellett, C alattuk teljes szélességben. 1300: egy sorban, negyed, negyed, fél. **Kapott kód:** hiányzik a `row`, és `colmd-6` helyett `col-md-6` kell.
 
-**16. fejezet, Mit látsz?** Nagy, teljes szélességű, piros körvonalú gomb. A két színosztály közül egy kell, itt a `btn-danger` a fölösleges. **Kapott oldal:**
+**16. fejezet, Mit látsz?** Nagy, teljes szélességű, teli piros gomb, és a felirata sem olvasható, mert az is piros. A `btn-outline-danger` átírja a betű színét, a `btn-danger` háttere viszont megmarad. A két színosztály közül csak az egyik kell. **Kapott oldal:**
 
 ```html
 <nav class="navbar navbar-expand-lg bg-light">

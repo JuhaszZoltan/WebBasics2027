@@ -116,13 +116,13 @@ Az első három a **relatív** út: a mostani fájl helyétől számít. A sajá
 > - `target="_blank"`: új lapon nyílik meg. Csak külső oldalnál használd, akkor is ritkán.
 > - A két címke közé az kerül, amire kattintani lehet. Legyen beszédes: „nézd meg a gépeinket”, ne „kattints ide”.
 
-4. A szövegben is elhelyezhetsz linket, és a kép is lehet link, ha az `<img>`-et az `<a>`-ba teszed:
+4. A szövegben is elhelyezhetsz linket, és a kép is lehet link, ha az `<img>`-et az `<a>`-ba teszed. A „Mi vár odalent?” bekezdésének a végére kerül:
 
 ```html
 Nézd meg <a href="machines.html">a gépeinket</a>!</p>
 ```
 
-5. A bajnokságra e-mailben lehet jelentkezni:
+5. A bajnokságra e-mailben lehet jelentkezni. Ez a kezdőlap utolsó bekezdése, a sorsolás alatt:
 
 ```html
 <p>Jelentkezés: <a href="mailto:bajnoksag@pixelpince.example">bajnoksag@pixelpince.example</a></p>

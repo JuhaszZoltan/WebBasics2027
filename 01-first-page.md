@@ -167,7 +167,7 @@ Mi van, ha azt akarod kiírni, hogy `<h1>`? Ha egyszerűen beírod, a böngész�
 > | `<small>` | apró betűs megjegyzés |
 > | `<sup>`, `<sub>` | felső és alsó index: m², H₂O |
 
-**Ellenőrizd:** írd a bekezdésbe, hogy `<p>Rock &amp; roll, 5 &lt; 10</p>`. Az oldalon ez jelenik meg: Rock & roll, 5 < 10.
+**Ellenőrizd:** írj a `</body>` elé egy új bekezdést: `<p>Rock &amp; roll, 5 &lt; 10</p>`. Az oldalon ez jelenik meg: Rock & roll, 5 < 10. Ha láttad, töröld ki.
 
 ## Mit látsz?
 
@@ -241,7 +241,7 @@ Kockajáték, de a szabályai egyetlen kupacban hevernek. Adj nekik szerkezetet!
 ![A játékszabály három szintű címsorokkal](img/t01-2.png)
 
 1. Három címsorszint kell, kihagyás nélkül. A „Dobás” és az „Értékelés” az „Egy kör” része.
-2. A `<` és a `>` a szövegben kóddal szerepeljen. Írd be egyszer kód nélkül is: mit csinál vele a böngésző?
+2. A `<` és a `>` a szövegben kóddal szerepeljen. Szóközzel a `<` után a böngésző még kitalálja, mit akarsz. Írd át próbaképp a „< 7”-et arra, hogy `<hét`: mi tűnik el, és meddig?
 3. Az „Értékelés” alatt a három szabály egy bekezdés, három sorban.
 4. A fontos részeket te választod, de háromnál több ne legyen.
 

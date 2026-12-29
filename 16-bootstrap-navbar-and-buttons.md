@@ -12,7 +12,7 @@ A rács után a kész építőelemek (component) következnek. Két fejezet vég
 
 ![A félkész oldal: sötét navigációs sáv, fejléckép, alatta a gépek képei](img/ch16.png)
 
-**Innen indulj:** az előző fejezet oldala jó alap. A menü és a fejléckép az eddigi `<header>` helyére kerül, a gépek képei maradnak, a hírek most kimaradnak. A `container` osztály a `<main>`-ről a szakaszokra kerül (`container mb-5`), mert a fejléckép az ablak teljes szélességét kitölti. A láblécről vedd le a `container-fluid` és az `mt-4` osztályt.
+**Innen indulj:** az előző fejezet oldala jó alap. A menü és a fejléckép az eddigi `<header>` helyére kerül, a gépek képei maradnak, a hírek most kimaradnak. A `container` osztály a `<main>`-ről a szakaszokra kerül (`container mb-5`), mert a fejléckép az ablak teljes szélességét kitölti. A láblécről vedd le a `container-fluid` és az `mt-4` osztályt. A `style.css`-ből töröld a `body` és a `h1, h2` szabályt: a háttér fehér lesz, a fejléckép címe pedig csak így lehet fehér. A `text-white` ugyanis a doboz színe, a cím csak örökölné, és a saját `h1` szabályod erősebb az öröklésnél.
 
 **Így használd a dokumentációt:** nyisd meg a [getbootstrap.com/docs/5.3](https://getbootstrap.com/docs/5.3/) oldalt, keresd meg az elemet, másold ki a hozzád legközelebb álló példát, és írd át a tartalmát. Fejből senki nem írja ezeket. Amit tudnod kell: melyik osztály mit csinál, hogy bátran törölj a példából, ami nem kell.
 

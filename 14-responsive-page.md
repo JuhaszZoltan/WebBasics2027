@@ -51,7 +51,7 @@ img {
 
 A kép kisebb lehet az eredetinél, nagyobb nem, és az aránya megmarad. Ez a szabály szinte minden oldalon ott van.
 
-Két további szabály ugyanide, ami szintén kilóghat egy keskeny kijelzőről:
+Két további szabály ugyanide, ami szintén kilóghat egy keskeny kijelzőről. A `section` és az `a` meglévő szabálya marad, ezek **hozzájuk adódnak**:
 
 ```css
 section {
@@ -77,7 +77,14 @@ Az első miatt a széles táblázat a saját szakaszán belül görgethető, nem
 >
 > Ugyanez tágabban a **fokozatos bővítés** (progressive enhancement): az alap mindenkinél működik, a jobb böngésző vagy nagyobb képernyő többet kap.
 
-Írd át az alapszabályokat a telefonhoz: kisebb címsorok, középre zárt fejléc megtapadás nélkül (sok helyet venne el), és a képtár egyetlen oszlop. A `grid-template-columns` sort egyszerűen töröld. A változó szabályok:
+Írd át az alapszabályokat a telefonhoz: kisebb címsorok, középre zárt fejléc megtapadás nélkül (sok helyet venne el), és a képtár egyetlen oszlop. A változó szabályok lejjebb vannak, ezeket pedig töröld:
+
+- a `.gallery` szabályából a `grid-template-columns` sort;
+- a `header` szabályából a `position`, a `top` és a `z-index` sort, valamint a három flexes sort (`display`, `align-items`, `gap`);
+- a `nav { margin-left: auto; }` szabályt;
+- a `section` szabályából a `scroll-margin-top` sort. A `padding` itt `1rem` legyen.
+
+A nagyobb képernyőn ezek visszajönnek a 14.4. részben. A változó szabályok:
 
 ```css
 h1 {
@@ -248,7 +255,7 @@ Milyen színű a szöveg 500, 600, 800 és 1000 képpontnál? És ha a két `@me
 
 1. Telefonon minden egymás alatt, a főcím `2rem`.
 2. 600 képponttól a két nap egymás mellett, a jegyek alattuk teljes szélességben.
-3. 900 képponttól három hasáb, a fejléckép magasabb, a főcím `3.5rem`.
+3. 900 képponttól három hasáb, a fejléckép magasabb, a főcím `3.5rem`. A 600-nál megadott `span 2` itt is érvényes: vedd vissza (`grid-column: span 1`).
 4. A cím mögött 75%-os sötét doboz van, hogy a kép fölött is olvasható maradjon.
 5. Próbáld ki 320, 599, 600, 899 és 900 képpont szélességben. Miért pont ezekben?
 

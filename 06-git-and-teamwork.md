@@ -164,9 +164,25 @@ Deleted branch cup-date (was 71d3ee5).
 
 ### Ütközés
 
-Ha két ágon **ugyanazt a sort** írták át, a Git nem tudja, melyik a jó. Ez az **ütközés** (merge conflict):
+Ha két ágon **ugyanazt a sort** írták át, a Git nem tudja, melyik a jó. Ez az **ütközés** (merge conflict). Idézz elő egyet! Az új ágon legyen 20 óra a bajnokság kezdete, a `main` ágon pedig 17:
 
 ```text
+git switch -c late-start
+```
+
+Írd át az `index.html`-t 20 órára, mentsd el, majd:
+
+```text
+git commit -am "A bajnokság 20 órakor kezdődik"
+git switch main
+```
+
+Most itt is írd át ugyanazt a sort, 17 órára, mentsd el, és próbáld beolvasztani a másik ágat:
+
+```text
+> git commit -am "A bajnokság 17 órakor kezdődik"
+[main 9ed4918] A bajnokság 17 órakor kezdődik
+
 > git merge late-start
 Auto-merging index.html
 CONFLICT (content): Merge conflict in index.html
@@ -183,7 +199,7 @@ A fájlba beírja mindkét változatot:
 >>>>>>> late-start
 ```
 
-Fent az áll, ami a mostani ágadon van, lent, ami a másikon. **Te döntesz:** hagyd meg a jót, töröld a másikat és a három jelölősort, mentsd el, majd `git add .` és `git commit -m "…"`. A VS Code gombokat is kínál hozzá a sorok fölött. Az ütközés nem hiba, hanem kérdés.
+Fent az áll, ami a mostani ágadon van, lent, ami a másikon. **Te döntesz:** hagyd meg a jót, töröld a másikat és a három jelölősort, mentsd el, majd `git add .` és `git commit -m "…"`. Egy harmadik változatot is írhatsz: itt legyen megint 18 óra, a következő fejezetekben ez áll. A VS Code gombokat is kínál hozzá a sorok fölött. Az ütközés nem hiba, hanem kérdés.
 
 ## 6.4. Fel a GitHubra
 

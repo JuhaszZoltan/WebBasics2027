@@ -187,7 +187,7 @@ Melyik takarja el a másikat, az `a` vagy a `c`? Miért?
 
 1. A kártya 300 képpont széles.
 2. A kör 64 képpontos, és 16 képponttal kilóg a kártya sarkából, felfelé is, jobbra is.
-3. A termék neve a **kép** alján ül, teljes szélességben, 75%-ban átlátszatlan sötét sávon. Ehhez a kép és a név közös dobozba kerül.
+3. A termék neve a **kép** alján ül, teljes szélességben, 75%-ban átlátszatlan sötét sávon. Ehhez a kép és a név közös dobozba kerül. Ha a sáv pár képponttal a kép alá lóg: a kép sorközi elem, a `display: block` segít.
 4. A `top` helyett `bottom`-mal igazítsd. Miért jobb így, ha a kép magassága változik?
 5. A kör akkor is legyen felül, ha eltűnt a kép mögött.
 
@@ -200,7 +200,7 @@ Melyik takarja el a másikat, az `a` vagy a `c`? Miért?
 1. A fejléc görgetéskor az ablak tetején marad.
 2. A sütis sáv mindig az ablak alján van, teljes szélességben.
 3. Az utolsó sor is elolvasható: a sáv nem takarhatja el. Mire kell ehhez helyet hagyni?
-4. A fejezetcímek is tapadjanak meg, közvetlenül a fejléc **alatt**. A következő fejezet címe tolja ki az előzőt. Ehhez minden fejezet külön `section` legyen: a megtapadó elem csak addig marad fent, amíg a **szülője** látszik.
+4. A fejezetcímek is tapadjanak meg, közvetlenül a fejléc **alatt**. A következő fejezet címe tolja ki az előzőt. Ehhez minden fejezet külön `section` legyen: a megtapadó elem csak addig marad fent, amíg a **szülője** látszik. Adj nekik háttérszínt is, különben a szöveg átlátszik mögöttük.
 
 ## Összefoglalás
 

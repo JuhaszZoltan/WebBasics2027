@@ -169,7 +169,7 @@ Nézd meg a „Holdfény” hírt: az oszlopon **belül** új `row` kezdődik. E
     </figure>
 ```
 
-A többi három gép ugyanígy készül.
+Ugyanígy készül a Banánugró, a Neon Rali és a Labi 8. A Holdfény most a hírek között szerepel.
 
 **Ellenőrizd:**
 
@@ -301,7 +301,7 @@ Saját CSS **nem kell**, minden megoldható Bootstrap-osztállyal.
 
 1. Telefonon két, `lg` mérettől négy oszlop. (A `row-cols-2 row-cols-lg-4` a soron adja meg az oszlopok számát.)
 2. A képek kerekek és rugalmasak, a szöveg középre igazított.
-3. A nevek `h2` elemek, de ötös címsornak látszanak.
+3. A nevek `h2` elemek, de ötös címsornak látszanak: ezt a `h5` **osztály** adja.
 4. A feladatkör halványabb. Az ajánló mondat kiemelt bekezdés (`lead`).
 
 ### 15/2. Három nap a hegyekben ★★☆

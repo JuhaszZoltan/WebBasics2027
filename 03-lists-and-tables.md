@@ -18,7 +18,7 @@ A táblázatoknak még nincs szegélyük. Ez nem hiba: a vonal is kinézet, azt 
 
 **Cél:** lista arról, mit hozzon magával a látogató.
 
-Hozd létre a `visit.html` fájlt a szokásos vázzal, `Látogatás – Pixelpince` címmel, és a `<h1>` alá írd:
+Hozd létre a `visit.html` fájlt a szokásos vázzal, `Látogatás – Pixelpince` címmel, a böngészőfül ikonjával és egy `<h1>Látogatás</h1>` címsorral. Alá írd:
 
 ```html
 <h2>Mit hozz magaddal?</h2>
@@ -85,7 +85,7 @@ Hozd létre a `visit.html` fájlt a szokásos vázzal, `Látogatás – Pixelpin
 
 ## 3.3. Lista a menüben
 
-A linkjeid eddig egy bekezdésben sorakoztak. A menü valójában lista: oldalak felsorolása. Írd át mindhárom oldalon:
+A linkjeid eddig egy bekezdésben sorakoztak. A menü valójában lista: oldalak felsorolása. Az új oldalra is kell menü, a másik kettőn pedig a bekezdés helyére kerül:
 
 ```html
 <ul>
@@ -99,7 +99,7 @@ Egyelőre függőleges és pontok vannak előtte. A 11. és a 13. fejezetben les
 
 ## 3.4. Táblázat
 
-**Cél:** nyitvatartás táblázatban.
+**Cél:** nyitvatartás táblázatban, a `<h2>Nyitvatartás és árak</h2>` címsor alatt.
 
 ```html
 <table>

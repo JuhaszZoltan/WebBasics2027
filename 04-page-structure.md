@@ -86,7 +86,7 @@ Az oldalaidon minden megvan, de az elemek egyetlen hosszú sorban állnak. Most 
 </section>
 ```
 
-Három szakasz lesz: `welcome`, `news`, `cup`. A hírek mindegyike önállóan is megállja a helyét, ezért `article`:
+Három szakasz lesz: `welcome`, `news`, `cup`. A `cup` a szombati bajnokságé: a címe itt már `h2`, alatta a sorsolásról szóló bekezdés. A jelentkezés sora a 4.3. részben kerül a végére. Az „Egy zseton, egy játék” rész kimarad. A hírek mindegyike önállóan is megállja a helyét, ezért `article`:
 
 ```html
 <section id="news">
@@ -119,6 +119,8 @@ A szakaszok azonosítói, mert a következő fejezetek ezekre hivatkoznak:
 ## 4.3. `div` és `span`
 
 **Cél:** összefogsz és megjelölsz olyan részeket, amelyeknek nincs külön elemük.
+
+Az első részlet a `cup` szakasz végére kerül, a második a Holdfényről szóló hírben van:
 
 ```html
 <div class="notice">

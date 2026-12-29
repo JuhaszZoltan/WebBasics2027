@@ -156,7 +156,7 @@ Az **Emmet** rövidítéseit nem kell telepíteni, a VS Code része. Mindjárt h
 
 1. A VS Code-ban, a bal oldali fájllistában kattints a **New File…** ikonra, és add meg a nevet: `index.html`.
 2. Az üres fájlba írj egyetlen felkiáltójelet: `!`, majd nyomd meg a **Tab** billentyűt. Az Emmet beír helyetted egy teljes HTML-vázat.
-3. A vázban írd át a `lang="en"` részt arra, hogy `lang="hu"`, a `Document` szót arra, hogy `Próba`, és a `<body>` alá írj egy bekezdést. Ezt kapod:
+3. A vázban írd át a `lang="en"` részt arra, hogy `lang="hu"`, a `Document` szót arra, hogy `Próba`, és a `<body>` alá írj egy bekezdést. Ezt kapod (az Emmet `initial-scale=1.0`-t ír, a kettő ugyanaz):
 
 ```html
 <!DOCTYPE html>

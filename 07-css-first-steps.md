@@ -132,6 +132,7 @@ a:hover {
 > | `nav a` | minden linkre, amely **bárhol** a `nav`-on belül van (leszármazott) |
 > | `main > h1` | arra a `h1`-re, amelynek a `main` a **közvetlen** szülője (gyerek) |
 > | `p.notice` | arra a `p`-re, amelyiknek `notice` osztálya van. Nincs szóköz! |
+> | `.notice.big` | arra, amelyiknek **mindkét** osztálya megvan. Itt sincs szóköz. |
 > | `a:hover` | a linkre, amíg fölötte van az egér |
 >
 > A `:hover` **álosztály** (pseudo-class): nem egy elemet jelöl, hanem az elem egy állapotát. Linkeknél ilyen még a `:link` (még nem járt ott a látogató), a `:visited` (már járt), a `:focus-visible` (billentyűzettel ide lépett) és az `:active` (épp kattint).

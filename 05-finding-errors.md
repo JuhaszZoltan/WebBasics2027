@@ -54,7 +54,7 @@ A fenti kódra ezeket írja (a sorszámokat elhagytam):
 | Element “p” not allowed as child of element “ul”… | az `ul`-ben közvetlenül csak `li` lehet | a bekezdés a lista elé |
 | End tag “strong” violates nesting rules. | a két elem keresztezi egymást | amit később nyitottál, azt zárd előbb |
 | No “em” element in scope but a “em” end tag seen. | az előző hiba következménye | magától eltűnik |
-| Duplicate ID “rules”. | kétszer ugyanaz az `id` | más név, vagy `class` |
+| Duplicate ID “rules”. | kétszer ugyanaz az `id`; egy külön sor azt is megmondja, hol volt az első | más név, vagy `class` |
 | Consider adding a “lang” attribute… | figyelmeztetés: hiányzik a nyelv | `<html lang="hu">` |
 
 4. Javítsd ki a hibákat **fentről lefelé**, és minden javítás után ellenőrizd újra. Egy hiba gyakran több üzenetet okoz, ezért kettő-három javítás után a lista a felére csökkenhet.
@@ -88,6 +88,8 @@ A javított oldal:
 |---|---|
 | Lefuttatod a javított fájlt. | „Document checking completed. No errors or warnings to show.” |
 | Ellenőrzöd a három oldaladat. | Egyik sem ad hibát. Ha igen, javítsd ki. |
+
+A `records.html` csak gyakorlásra kellett: ha végeztél vele, töröld.
 
 ## 5.2. Kell-e mindig feltölteni?
 
