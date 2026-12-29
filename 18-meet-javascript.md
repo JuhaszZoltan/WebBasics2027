@@ -50,7 +50,7 @@ Ez a fejezet kóstoló: látod, hogyan kerül az oldalra, és írsz egy működ�
 >
 > 1995 tavaszán a Netscape felvett egy programozót, Brendan Eichet, hogy a böngészőjükbe tegyen egy egyszerű programnyelvet. Az első változatot májusban, tíz nap alatt írta meg, Mocha néven.
 >
-> Az év végére JavaScript lett belőle. A név üzleti döntés volt: a Java akkoriban a legdivatosabb nyelv volt, és a két cég, a Netscape és a Sun együttműködött. A két nyelvnek azon kívül, hogy mindkettőben van kapcsos zárójel, nem sok köze van egymáshoz. 1997-ben a nyelvből szabvány lett, ECMAScript néven; a mai változatok ezért kapnak olyan neveket, mint ES2025. (Forrás: [Brendan Eich blogja](https://brendaneich.com/2008/04/popularity/).)
+> Az év végére JavaScript lett belőle. A név üzleti döntés volt: a Java akkoriban a legdivatosabb nyelv volt, és a két cég, a Netscape és a Sun együttműködött. A két nyelvnek azon kívül, hogy mindkettőben van kapcsos zárójel, nem sok köze van egymáshoz. 1997-ben a nyelvből szabvány lett, ECMAScript néven; a mai változatok ezért kapnak olyan neveket, mint ES2025. (Forrás: Allen Wirfs-Brock és Brendan Eich: [JavaScript: The First 20 Years](https://zenodo.org/record/4960086).)
 
 ## 18.2. Külső fájl
 
