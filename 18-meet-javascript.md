@@ -193,7 +193,7 @@ Mindhárom feladathoz kész HTML-t kapsz: csak a `script.js` hiányzik mellőle.
 
 ### 18/1. Ne nyomd meg! ★☆☆
 
-**Kapott fájl:** [`files/18-1-counter`](files/18-1-counter): `index.html`
+**Kapott fájl:** [`files/18-1-counter`](files/18-1-counter): [`index.html`](files/18-1-counter/index.html)
 
 ![Piros gomb, fölötte a „10 kattintás” felirat, alatta a „Megmondtam.” üzenet](img/t18-1.png)
 
@@ -203,7 +203,7 @@ Mindhárom feladathoz kész HTML-t kapsz: csak a `script.js` hiányzik mellőle.
 
 ### 18/2. Csocsóbajnokság ★★☆
 
-**Kapott fájl:** [`files/18-2-scoreboard`](files/18-2-scoreboard): `index.html`
+**Kapott fájl:** [`files/18-2-scoreboard`](files/18-2-scoreboard): [`index.html`](files/18-2-scoreboard/index.html)
 
 ![Pontozótábla: kék 3, piros 1, mindkettő alatt Gól! gomb, legalul Új meccs](img/t18-2.png)
 
@@ -214,7 +214,7 @@ Mindhárom feladathoz kész HTML-t kapsz: csak a `script.js` hiányzik mellőle.
 
 ### 18/3. Elárulom a végét ★★☆
 
-**Kapott fájl:** [`files/18-3-spoiler`](files/18-3-spoiler): `index.html`
+**Kapott fájl:** [`files/18-3-spoiler`](files/18-3-spoiler): [`index.html`](files/18-3-spoiler/index.html)
 
 ![Filmkritika, alatta sárga dobozban a megoldás, a gomb felirata: Inkább elfelejtem](img/t18-3.png)
 

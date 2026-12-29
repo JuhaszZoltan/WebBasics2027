@@ -208,7 +208,7 @@ section small {
 
 ### 8/1. Meghívó ★☆☆
 
-**Kapott fájl:** [`files/08-1-invitation`](files/08-1-invitation): `texts.txt`
+**Kapott fájl:** [`files/08-1-invitation`](files/08-1-invitation): [`texts.txt`](files/08-1-invitation/texts.txt)
 
 ![Rózsaszín hátterű meghívó középre igazított, talpas betűkkel](img/t08-1.png)
 
@@ -220,7 +220,7 @@ section small {
 
 ### 8/2. Akciós szórólap ★★☆
 
-**Kapott fájl:** [`files/08-2-flyer`](files/08-2-flyer): `texts.txt`
+**Kapott fájl:** [`files/08-2-flyer`](files/08-2-flyer): [`texts.txt`](files/08-2-flyer/texts.txt)
 
 ![Zöldséges szórólapja: áthúzott régi árak, mellettük nagy piros új árak](img/t08-2.png)
 

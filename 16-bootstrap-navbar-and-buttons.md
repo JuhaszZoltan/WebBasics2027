@@ -162,7 +162,7 @@ Ez a részlet a 4-es Bootstraphez készült. Írd át az 5-ösre! Négy helyen k
 
 ### 16/1. Pacsi Kutyaiskola ★★☆
 
-**Kapott fájlok:** [`files/16-1-dog-school`](files/16-1-dog-school): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/16-1-dog-school`](files/16-1-dog-school): [`texts.txt`](files/16-1-dog-school/texts.txt), [`images`](files/16-1-dog-school/images) mappa
 
 ![Kutyaiskola: rögzített menü jobb oldalt zöld gombbal, alatta kutyás fejléckép sötét dobozban fehér szöveggel](img/t16-1.png)
 
@@ -174,7 +174,7 @@ Ez a részlet a 4-es Bootstraphez készült. Írd át az 5-ösre! Négy helyen k
 
 ### 16/2. Kvízkérdés ★☆☆
 
-**Kapott fájl:** [`files/16-2-quiz-buttons`](files/16-2-quiz-buttons): `texts.txt`
+**Kapott fájl:** [`files/16-2-quiz-buttons`](files/16-2-quiz-buttons): [`texts.txt`](files/16-2-quiz-buttons/texts.txt)
 
 ![Kvízkérdés négy nagy válaszgombbal, két oszlopban, alattuk az Előző és a Következő gomb](img/t16-2.png)
 

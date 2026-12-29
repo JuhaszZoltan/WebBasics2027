@@ -218,7 +218,7 @@ Ez a lista a böngészőben jól néz ki. Mi a baj vele, és hogyan lenne helyes
 
 ### 3/1. Tábori csomaglista ★☆☆
 
-**Kapott fájl:** [`files/03-1-packing-list`](files/03-1-packing-list): `texts.txt`
+**Kapott fájl:** [`files/03-1-packing-list`](files/03-1-packing-list): [`texts.txt`](files/03-1-packing-list/texts.txt)
 
 ![Egymásba ágyazott, pontozott lista, alatta számozott lista](img/t03-1.png)
 
@@ -228,7 +228,7 @@ Ez a lista a böngészőben jól néz ki. Mi a baj vele, és hogyan lenne helyes
 
 ### 3/2. A 7-es busz ★★☆
 
-**Kapott fájlok:** [`files/03-2-bus-timetable`](files/03-2-bus-timetable): `texts.txt`, `style.css`
+**Kapott fájlok:** [`files/03-2-bus-timetable`](files/03-2-bus-timetable): [`texts.txt`](files/03-2-bus-timetable/texts.txt), [`style.css`](files/03-2-bus-timetable/style.css)
 
 ![Menetrend: óránként a munkanapi, szombati és vasárnapi indulások percei](img/t03-2.png)
 
@@ -245,7 +245,7 @@ A kapott stíluslap csak vonalakat rajzol a cellák köré. A `<head>`-be kell h
 
 ### 3/3. Órarend ★★★
 
-**Kapott fájlok:** [`files/03-3-school-timetable`](files/03-3-school-timetable): `texts.txt`, `style.css` (vonalak a cellák köré, a 3/2. feladatban leírt sorral kötöd be)
+**Kapott fájlok:** [`files/03-3-school-timetable`](files/03-3-school-timetable): [`texts.txt`](files/03-3-school-timetable/texts.txt), [`style.css`](files/03-3-school-timetable/style.css) (vonalak a cellák köré, a 3/2. feladatban leírt sorral kötöd be)
 
 ![Órarend három napra, két duplaórával és egy közös ebéddel](img/t03-3.png)
 

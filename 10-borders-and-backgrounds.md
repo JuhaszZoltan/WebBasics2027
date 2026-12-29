@@ -164,7 +164,7 @@ td {
 
 ### 10/1. Névjegykártya ★☆☆
 
-**Kapott fájlok:** [`files/10-1-business-card`](files/10-1-business-card): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/10-1-business-card`](files/10-1-business-card): [`texts.txt`](files/10-1-business-card/texts.txt), [`images`](files/10-1-business-card/images) mappa
 
 ![Névjegykártya kerek arcképpel, bal oldalán vastag narancssárga csíkkal](img/t10-1.png)
 
@@ -175,7 +175,7 @@ td {
 
 ### 10/2. Polaroid ★★☆
 
-**Kapott fájlok:** [`files/10-2-polaroid`](files/10-2-polaroid): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/10-2-polaroid`](files/10-2-polaroid): [`texts.txt`](files/10-2-polaroid/texts.txt), [`images`](files/10-2-polaroid/images) mappa
 
 ![Polaroid fénykép: fehér keret, alul szélesebb sáv felirattal](img/t10-2.png)
 
@@ -188,7 +188,7 @@ td {
 
 ### 10/3. Csillagles ★★☆
 
-**Kapott fájlok:** [`files/10-3-poster`](files/10-3-poster): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/10-3-poster`](files/10-3-poster): [`texts.txt`](files/10-3-poster/texts.txt), [`images`](files/10-3-poster/images) mappa
 
 ![Csillagos égbolt a háttérben fehér felirattal, alatta csíkozás nélküli, szegélyezett táblázat](img/t10-3.png)
 

@@ -168,7 +168,7 @@ Hol lesznek a dobozok? Rajzold le mind a hármat ugyanahhoz a HTML-hez: egy `div
 
 ### 13/1. Bérletek ★★☆
 
-**Kapott fájl:** [`files/13-1-pricing`](files/13-1-pricing): `texts.txt`
+**Kapott fájl:** [`files/13-1-pricing`](files/13-1-pricing): [`texts.txt`](files/13-1-pricing/texts.txt)
 
 ![Három egyforma magas árkártya egymás mellett, a gombok egy vonalban a kártyák alján](img/t13-1.png)
 
@@ -179,7 +179,7 @@ Hol lesznek a dobozok? Rajzold le mind a hármat ugyanahhoz a HTML-hez: egy `div
 
 ### 13/2. Fotófal ★★☆
 
-**Kapott fájlok:** [`files/13-2-photo-wall`](files/13-2-photo-wall): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/13-2-photo-wall`](files/13-2-photo-wall): [`texts.txt`](files/13-2-photo-wall/texts.txt), [`images`](files/13-2-photo-wall/images) mappa
 
 ![Fotófal: egy nagy kép két sor és két oszlop méretben, mellette két kicsi, alattuk egy kicsi és egy széles](img/t13-2.png)
 
@@ -190,7 +190,7 @@ Hol lesznek a dobozok? Rajzold le mind a hármat ugyanahhoz a HTML-hez: egy `div
 
 ### 13/3. Csevegés ★★☆
 
-**Kapott fájl:** [`files/13-3-chat`](files/13-3-chat): `texts.txt`
+**Kapott fájl:** [`files/13-3-chat`](files/13-3-chat): [`texts.txt`](files/13-3-chat/texts.txt)
 
 ![Csevegőbuborékok: a kapott üzenetek balra fehérek, a sajátok jobbra zöldek](img/t13-3.png)
 

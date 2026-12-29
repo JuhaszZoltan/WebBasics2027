@@ -157,7 +157,7 @@ Szoktasd rá magad: **minden befejezett résznél ellenőrizz**, ne csak a vég�
 
 A menza oldala „jónak látszik”. A validátor mást mond.
 
-**Kapott fájlok:** [`files/05-1-menu-errors`](files/05-1-menu-errors): `index.html`, `images` mappa
+**Kapott fájlok:** [`files/05-1-menu-errors`](files/05-1-menu-errors): [`index.html`](files/05-1-menu-errors/index.html), [`images`](files/05-1-menu-errors/images) mappa
 
 1. **Futtatás előtt** olvasd végig a kódot, és írd le, hány hibát látsz.
 2. Futtasd le a validátort, és javíts **felülről lefelé**, minden javítás után újra ellenőrizve. Egy javítás néha több üzenetet is eltüntet.
@@ -168,7 +168,7 @@ A menza oldala „jónak látszik”. A validátor mást mond.
 
 Ezt az oldalt valaki már rendbe tette, állítólag. Hét hiba van benne, és nem mindegyiket találja meg a validátor.
 
-**Kapott fájlok:** [`files/05-2-hidden-errors`](files/05-2-hidden-errors): `index.html`, `images` mappa
+**Kapott fájlok:** [`files/05-2-hidden-errors`](files/05-2-hidden-errors): [`index.html`](files/05-2-hidden-errors/index.html), [`images`](files/05-2-hidden-errors/images) mappa
 
 ![A kutyás verseny oldala javítás után: menü, szabályok, kép, háromoszlopos táblázat](img/t05-2.png)
 

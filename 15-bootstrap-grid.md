@@ -293,7 +293,7 @@ Két hiba miatt nem kerül egymás mellé a két doboz. Melyik kettő?
 
 ### 15/1. A szerkesztőség ★☆☆
 
-**Kapott fájlok:** [`files/15-1-team`](files/15-1-team): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/15-1-team`](files/15-1-team): [`texts.txt`](files/15-1-team/texts.txt), [`images`](files/15-1-team/images) mappa
 
 ![Négy szerkesztő kerek arcképe egymás mellett, alattuk név, feladat és egy mondat](img/t15-1.png)
 
@@ -306,7 +306,7 @@ Saját CSS **nem kell**, minden megoldható Bootstrap-osztállyal.
 
 ### 15/2. Három nap a hegyekben ★★☆
 
-**Kapott fájlok:** [`files/15-2-zigzag`](files/15-2-zigzag): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/15-2-zigzag`](files/15-2-zigzag): [`texts.txt`](files/15-2-zigzag/texts.txt), [`images`](files/15-2-zigzag/images) mappa
 
 ![Három sor: kép balra, szöveg jobbra, majd fordítva, majd megint ugyanúgy](img/t15-2.png)
 

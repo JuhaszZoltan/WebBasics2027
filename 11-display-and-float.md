@@ -137,7 +137,7 @@ Hol van az „első” és hol a „második” szöveg? Mi változik, ha a `cle
 
 ### 11/1. Lexikon: a sün ★★☆
 
-**Kapott fájlok:** [`files/11-1-encyclopedia`](files/11-1-encyclopedia): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/11-1-encyclopedia`](files/11-1-encyclopedia): [`texts.txt`](files/11-1-encyclopedia/texts.txt), [`images`](files/11-1-encyclopedia/images) mappa
 
 ![Lexikonoldal: az első szakasznál balra, a másodiknál jobbra úsztatott sünös kép](img/t11-1.png)
 
@@ -148,7 +148,7 @@ Hol van az „első” és hol a „második” szöveg? Mi változik, ha a `cle
 
 ### 11/2. Címkefelhő ★☆☆
 
-**Kapott fájl:** [`files/11-2-tag-cloud`](files/11-2-tag-cloud): `texts.txt`
+**Kapott fájl:** [`files/11-2-tag-cloud`](files/11-2-tag-cloud): [`texts.txt`](files/11-2-tag-cloud/texts.txt)
 
 ![Lekerekített címkék egymás mellett, középre rendezve, hármuk nagyobb és sötétebb](img/t11-2.png)
 

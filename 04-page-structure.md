@@ -225,7 +225,7 @@ Rajzold le a fáját ennek a részletnek. Ki a `strong` szülője? Kik az `h3` t
 
 A megrendelő csak egy vázlatot küldött. Találd meg, melyik doboz melyik elem!
 
-**Kapott fájl:** [`files/04-1-book-club`](files/04-1-book-club): `texts.txt`
+**Kapott fájl:** [`files/04-1-book-club`](files/04-1-book-club): [`texts.txt`](files/04-1-book-club/texts.txt)
 
 ```text
 +----------------------------------------------+
@@ -251,7 +251,7 @@ A megrendelő csak egy vázlatot küldött. Találd meg, melyik doboz melyik ele
 
 ### 4/2. Gyakori kérdések ★☆☆
 
-**Kapott fájl:** [`files/04-2-faq`](files/04-2-faq): `texts.txt`
+**Kapott fájl:** [`files/04-2-faq`](files/04-2-faq): [`texts.txt`](files/04-2-faq/texts.txt)
 
 ![Számozott kérdéslista, alatta a kérdések egyenként, válasszal és visszalinkkel](img/t04-2.png)
 

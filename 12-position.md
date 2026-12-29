@@ -181,7 +181,7 @@ Melyik takarja el a másikat, az `a` vagy a `c`? Miért?
 
 ### 12/1. Leárazva ★★☆
 
-**Kapott fájlok:** [`files/12-1-product`](files/12-1-product): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/12-1-product`](files/12-1-product): [`texts.txt`](files/12-1-product/texts.txt), [`images`](files/12-1-product/images) mappa
 
 ![Termékkártya: a jobb felső sarkán kilógó piros kör „−30%” felirattal, a kép alján áttetsző sávban a termék neve](img/t12-1.png)
 
@@ -193,7 +193,7 @@ Melyik takarja el a másikat, az `a` vagy a `c`? Miért?
 
 ### 12/2. Regény folytatásokban ★★☆
 
-**Kapott fájl:** [`files/12-2-reading`](files/12-2-reading): `texts.txt`
+**Kapott fájl:** [`files/12-2-reading`](files/12-2-reading): [`texts.txt`](files/12-2-reading/texts.txt)
 
 ![Görgetés közben fent marad a regény címe, lent a sütikről szóló sáv](img/t12-2.png)
 

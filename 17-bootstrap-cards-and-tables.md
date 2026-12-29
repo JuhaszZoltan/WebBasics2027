@@ -225,7 +225,7 @@ A táblázat nem csíkos, a jelvény nem látszik, az üzenet pedig sima szöveg
 
 ### 17/1. Szünet Büfé ★★☆
 
-**Kapott fájlok:** [`files/17-1-menu`](files/17-1-menu): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/17-1-menu`](files/17-1-menu): [`texts.txt`](files/17-1-menu/texts.txt), [`images`](files/17-1-menu/images) mappa
 
 ![Étlap hat kártyával, három oszlopban: étel képe, neve, címkék és ára](img/t17-1.png)
 
@@ -236,7 +236,7 @@ A táblázat nem csíkos, a jelvény nem látszik, az üzenet pedig sima szöveg
 
 ### 17/2. Kiadó lakás ★★★
 
-**Kapott fájlok:** [`files/17-2-flat`](files/17-2-flat): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/17-2-flat`](files/17-2-flat): [`texts.txt`](files/17-2-flat/texts.txt), [`images`](files/17-2-flat/images) mappa
 
 ![Lakáshirdetés: bal oldalt nagy kép és adattábla, jobb oldalt árkártya, lista és sárga figyelmeztetés](img/t17-2.png)
 

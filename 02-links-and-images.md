@@ -17,7 +17,7 @@ A web attól web, hogy az oldalai egymásra mutatnak. Ebben a fejezetben elkész
 **Cél:** rend a mappában, mielőtt több fájlod lenne.
 
 1. Töltsd le a jegyzet fájljait (**WebBasicsFiles2027**) a [legfrissebb kiadás](https://github.com/JuhaszZoltan/WebBasics2027/releases/latest) oldaláról, és csomagold ki.
-2. A `pixelpince` mappából másold a saját mappádba az `images` mappát.
+2. A [`pixelpince`](files/pixelpince) mappából másold a saját mappádba az `images` mappát.
 3. Hozz létre egy új, üres fájlt `machines.html` néven.
 
 ```text
@@ -199,7 +199,7 @@ a) `images/logo.png` b) `../images/logo.png` c) `pages/images/logo.png` d) `..\i
 
 ### 2/1. A belső bolygók ★☆☆
 
-**Kapott fájlok:** [`files/02-1-planets`](files/02-1-planets): `texts.txt`, `images` mappa négy képpel
+**Kapott fájlok:** [`files/02-1-planets`](files/02-1-planets): [`texts.txt`](files/02-1-planets/texts.txt), [`images`](files/02-1-planets/images) mappa négy képpel
 
 ![Négy bolygó képe egymás alatt, mindegyik alatt felirattal](img/t02-1.png)
 
@@ -212,7 +212,7 @@ a) `images/logo.png` b) `../images/logo.png` c) `pages/images/logo.png` d) `..\i
 
 Az osztálykirándulás oldalai mappákba vannak rendezve, és minden linknek működnie kell.
 
-**Kapott fájlok:** [`files/02-2-trip`](files/02-2-trip): `texts.txt`, `photos` mappa két képpel
+**Kapott fájlok:** [`files/02-2-trip`](files/02-2-trip): [`texts.txt`](files/02-2-trip/texts.txt), [`photos`](files/02-2-trip/photos) mappa két képpel
 
 ```text
 02-2-trip

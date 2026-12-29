@@ -288,7 +288,7 @@ footer {
 
 A HTML kész, **nem írhatsz bele**. A stíluslap még hiányzik.
 
-**Kapott fájl:** [`files/07-1-weather`](files/07-1-weather): `index.html`
+**Kapott fájl:** [`files/07-1-weather`](files/07-1-weather): [`index.html`](files/07-1-weather/index.html)
 
 ![A szombat sárga, a vasárnap kék dobozban, a viharjelzés piros háttéren fehér betűkkel](img/t07-1.png)
 
@@ -301,7 +301,7 @@ A HTML kész, **nem írhatsz bele**. A stíluslap még hiányzik.
 
 ### 7/2. Szelektorvadászat ★★☆
 
-**Kapott fájl:** [`files/07-2-selectors`](files/07-2-selectors): `index.html`
+**Kapott fájl:** [`files/07-2-selectors`](files/07-2-selectors): [`index.html`](files/07-2-selectors/index.html)
 
 ![Állatmenhely oldala: lila címsorok, sárga háttér az új kutyák, rózsaszín az új macska mögött](img/t07-2.png)
 

@@ -240,7 +240,7 @@ Milyen színű a szöveg 500, 600, 800 és 1000 képpontnál? És ha a két `@me
 
 ### 14/1. Pocsolya Fesztivál ★★★
 
-**Kapott fájlok:** [`files/14-1-festival`](files/14-1-festival): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/14-1-festival`](files/14-1-festival): [`texts.txt`](files/14-1-festival/texts.txt), [`images`](files/14-1-festival/images) mappa
 
 ![A fesztivál oldala széles képernyőn: nagy fejléckép, alatta három hasáb](img/t14-1.png)
 
@@ -254,7 +254,7 @@ Milyen színű a szöveg 500, 600, 800 és 1000 képpontnál? És ha a két `@me
 
 ### 14/2. Nyomtatható recept ★★☆
 
-**Kapott fájlok:** [`files/14-2-recipe`](files/14-2-recipe): `texts.txt`, `images` mappa
+**Kapott fájlok:** [`files/14-2-recipe`](files/14-2-recipe): [`texts.txt`](files/14-2-recipe/texts.txt), [`images`](files/14-2-recipe/images) mappa
 
 ![Palacsintarecept: menü, bal oldalt kép, jobb oldalt a hozzávalók, alattuk a lépések](img/t14-2.png)
 

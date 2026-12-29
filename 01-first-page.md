@@ -220,7 +220,7 @@ Ezt az oldalt valaki más írta. Olvasd el, és válaszolj: melyik elem hibás, 
 
 Bodza tegnapelőtt nem jött haza. Készíts róla hirdetést!
 
-**Kapott fájl:** [`files/01-1-lost-cat`](files/01-1-lost-cat): `texts.txt`
+**Kapott fájl:** [`files/01-1-lost-cat`](files/01-1-lost-cat): [`texts.txt`](files/01-1-lost-cat/texts.txt)
 
 ![A hirdetés: nagy címsor, alatta három kisebb címsor bekezdésekkel, legalul apró betűs sor](img/t01-1.png)
 
@@ -236,7 +236,7 @@ Bodza tegnapelőtt nem jött haza. Készíts róla hirdetést!
 
 Kockajáték, de a szabályai egyetlen kupacban hevernek. Adj nekik szerkezetet!
 
-**Kapott fájl:** [`files/01-2-dice-game`](files/01-2-dice-game): `texts.txt`
+**Kapott fájl:** [`files/01-2-dice-game`](files/01-2-dice-game): [`texts.txt`](files/01-2-dice-game/texts.txt)
 
 ![A játékszabály három szintű címsorokkal](img/t01-2.png)
 

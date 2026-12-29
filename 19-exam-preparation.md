@@ -53,7 +53,7 @@ A követelmények pontos szövegét a szakma **képzési és kimeneti követelm�
 
 ## 19.4. „A” feladatsor: Szikla és Kréta (vezetett megoldás)
 
-A forrásfájlok a letölthető **WebBasicsFiles2027** `exam-a` mappájában vannak: `texts.txt` és az `images` mappa.
+A forrásfájlok a letölthető **WebBasicsFiles2027** [`exam-a`](files/exam-a) mappájában vannak: [`texts.txt`](files/exam-a/texts.txt) és az [`images`](files/exam-a/images) mappa.
 
 ![Az A feladatsor drótváza: bal oldalt a 768 képpontnál szélesebb, jobb oldalt a telefonos elrendezés](img/wireframe-a.svg)
 
@@ -187,7 +187,7 @@ A teljes, megjegyzésekkel ellátott megoldás: [`samples/exam-a/index.html`](sa
 
 ## 19.5. „B” feladatsor: Szárnysuhanás Lepkeház (Bootstrap)
 
-Mappa: `exam-b`. Időkeret: 60 perc.
+Mappa: [`exam-b`](files/exam-b), benne [`texts.txt`](files/exam-b/texts.txt) és az [`images`](files/exam-b/images) mappa. Időkeret: 60 perc.
 
 ![A B feladatsor drótváza: menü, fejléckép, bevezető, három kártya, táblázat és lista, lábléc](img/wireframe-b.svg)
 
@@ -230,7 +230,7 @@ Mappa: `exam-b`. Időkeret: 60 perc.
 
 ## 19.6. „C” feladatsor: Kartonhajó-futam (saját CSS)
 
-Mappa: `exam-c`. Időkeret: 60 perc. Ez a legnehezebb: lebegtetés, pozicionálás és rács is van benne.
+Mappa: [`exam-c`](files/exam-c), benne [`texts.txt`](files/exam-c/texts.txt) és az [`images`](files/exam-c/images) mappa. Időkeret: 60 perc. Ez a legnehezebb: lebegtetés, pozicionálás és rács is van benne.
 
 ![A C feladatsor drótváza: két szakasz lebegtetett képpel, három díj egymás mellett](img/wireframe-c.svg)
 

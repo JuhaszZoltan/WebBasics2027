@@ -8,7 +8,7 @@ A folytatása a [JavaScript-jegyzet](https://github.com/JuhaszZoltan/JavaScriptB
 
 ![A Pixelpince oldala](img/ch17.png)
 
-**Verzió:** 0.19.0 (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
+**Verzió:** 0.19.1 (lásd [CHANGELOG.md](CHANGELOG.md)) · **Licenc:** [CC BY-NC-SA 4.0](LICENSE)
 
 Legfrissebb verzió: https://github.com/JuhaszZoltan/WebBasics2027/releases/latest
 

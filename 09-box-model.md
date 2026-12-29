@@ -220,7 +220,7 @@ A teljes stíluslap: [`samples/ch09/style.css`](samples/ch09/style.css).
 
 ### 9/1. A nap mondása ★★☆
 
-**Kapott fájl:** [`files/09-1-quote`](files/09-1-quote): `texts.txt`
+**Kapott fájl:** [`files/09-1-quote`](files/09-1-quote): [`texts.txt`](files/09-1-quote/texts.txt)
 
 ![Fehér kártya halványkék háttéren, benne világos dobozban az idézet](img/t09-1.png)
 
@@ -234,7 +234,7 @@ A teljes stíluslap: [`samples/ch09/style.css`](samples/ch09/style.css).
 
 Diagram, rajzprogram nélkül: minden sáv egy doboz.
 
-**Kapott fájl:** [`files/09-2-bar-chart`](files/09-2-bar-chart): `texts.txt`
+**Kapott fájl:** [`files/09-2-bar-chart`](files/09-2-bar-chart): [`texts.txt`](files/09-2-bar-chart/texts.txt)
 
 ![Négy vízszintes sáv, hosszuk 50, 25, 19 és 6 százalék](img/t09-2.png)
 
