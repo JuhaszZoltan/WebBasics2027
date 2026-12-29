@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- A 10. fejezet végállapota: szegély, árnyék, háttérkép -->
+<html lang="hu">
+<head>
+  <!-- A karakterkódolás: ettől jók az ékezetes betűk -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Látogatás – Pixelpince</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A stíluslap a head elemben van bekötve -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fejléc: logó, név, menü -->
+  <header>
+    <img src="images/logo.png" alt="A Pixelpince logója: sárga szellem" width="64" height="64">
+    <p>Pixelpince</p>
+    <nav>
+      <!-- A menü lista: oldalak felsorolása -->
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="machines.html">Gépek</a></li>
+        <li><a href="visit.html">Látogatás</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- A fő tartalom, oldalanként egy -->
+  <main>
+    <h1>Látogatás</h1>
+
+    <!-- Az árak és a nyitvatartás -->
+    <section id="prices">
+      <h2>Nyitvatartás és árak</h2>
+      <table>
+        <caption>Nyitvatartás</caption>
+        <tr>
+          <th>Nap</th>
+          <th>Nyitás</th>
+          <th>Zárás</th>
+        </tr>
+        <tr>
+          <td>Szerda–péntek</td>
+          <td>15:00</td>
+          <td>21:00</td>
+        </tr>
+        <tr>
+          <td>Szombat</td>
+          <td>10:00</td>
+          <td>23:00</td>
+        </tr>
+        <tr>
+          <td>Vasárnap</td>
+          <td>10:00</td>
+          <td>19:00</td>
+        </tr>
+      </table>
+
+      <table>
+        <caption>Árak</caption>
+        <thead>
+          <tr>
+            <th>Jegy</th>
+            <th>Hétköznap</th>
+            <th>Hétvége</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1 zseton</td>
+            <!-- Összevont cella: ebben a sorban eggyel kevesebb td kell -->
+            <td colspan="2">200 Ft</td>
+          </tr>
+          <tr>
+            <td>10 zseton</td>
+            <td colspan="2">1800 Ft</td>
+          </tr>
+          <tr>
+            <td>Napijegy</td>
+            <td>3500 Ft</td>
+            <td>4500 Ft</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="play">
+      <h2>Így juthatsz játékhoz</h2>
+      <ol>
+        <li>Válts zsetont a pultnál.</li>
+        <li>Állj be a kiválasztott gép sorába.</li>
+        <li>Játssz, amíg ki nem esel.</li>
+      </ol>
+    </section>
+
+    <section id="bring">
+      <h2>Mit hozz magaddal?</h2>
+      <ul>
+        <li>jókedvet</li>
+        <!-- A belső lista a külső li elemén belül van -->
+        <li>egy barátot, mert két játékgépünk kétszemélyes:
+          <ul>
+            <li>Neon Rali</li>
+            <li>Űrkapitány</li>
+          </ul>
+        </li>
+        <li>pulóvert: a pince nyáron is hűvös</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Lábléc -->
+  <footer>
+    <p>&copy; 2027 Pixelpince · Kőhíd utca 12.</p>
+    <p><a href="#">Vissza az oldal tetejére</a></p>
+  </footer>
+</body>
+</html>

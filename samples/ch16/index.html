@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!-- A 16. fejezet végállapota: navigációs sáv, fejléckép, gombok -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixelpince – retró játékterem</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A Bootstrap stíluslapja; az integrity a fájl ujjlenyomata -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- A saját stíluslap a Bootstrap után jön, így felülírhatja -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <!-- 768 képponttól egysoros menü, alatta gomb mögé csukódik; fixed-top: mindig fent marad -->
+    <nav class="navbar navbar-expand-md bg-dark fixed-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <!-- Üres alt: mellette ott a név, kétszer fölösleges felolvasni -->
+          <img src="images/logo.png" alt="" width="32" height="32">
+          Pixelpince
+        </a>
+        <!-- A data-bs-target a lenyíló doboz azonosítója: #menu -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <!-- Az ms-auto a menüpontokat jobbra tolja -->
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gépek</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cup">Bajnokság</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Fejléckép: a hátterét a style.css adja -->
+    <div class="hero text-white text-center p-5 mb-4">
+      <h1 class="display-4 fw-bold">Egy zseton, egy játék</h1>
+      <p class="lead">Retró játékterem a Kőhíd utca 12. alatti pincében.</p>
+      <a href="#gallery" class="btn btn-warning btn-lg">Nézd meg a gépeket</a>
+    </div>
+
+    <!-- A képek kártyái a 17. fejezetben készülnek el -->
+    <section id="gallery" class="container mb-5">
+      <h2>Gépek</h2>
+      <div class="row g-3">
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-space.jpg" alt="Kék játékgép, a képernyőjén pixeles űrlények" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Űrkapitány</figcaption>
+        </figure>
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-jump.jpg" alt="Narancssárga játékgép, a képernyőjén létrák és banánok" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Banánugró</figcaption>
+        </figure>
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-race.jpg" alt="Lila játékgép, a képernyőjén piros autó az úton" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Neon Rali</figcaption>
+        </figure>
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-maze.jpg" alt="Zöld játékgép, a képernyőjén labirintus" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Labi 8</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="cup" class="container mb-5">
+      <h2>Szombati bajnokság</h2>
+      <p>A nevezés ingyenes, de csak <strong>16 hely</strong> van.</p>
+      <a href="mailto:bajnoksag@pixelpince.example" class="btn btn-outline-dark">Jelentkezem</a>
+    </section>
+  </main>
+
+  <!-- Lábléc -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2027 Pixelpince</p>
+  </footer>
+
+  <!-- A Bootstrap mozgó elemeihez (menügomb) kell -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

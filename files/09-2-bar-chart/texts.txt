@@ -1,0 +1,9 @@
+A böngésző címsora: Mivel jársz iskolába?
+
+Mivel jársz iskolába?
+A 9. K válaszai, 32 tanuló
+busz: 50%
+gyalog: 25%
+kerékpár: 19%
+egyéb: 6%
+Az egyéb: egy roller és egy nagyon türelmes nagyapa.

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!-- A 17. fejezet végállapota: kártyák, táblázat, figyelmeztetés -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixelpince – retró játékterem</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A Bootstrap stíluslapja; az integrity a fájl ujjlenyomata -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- A saját stíluslap a Bootstrap után jön, így felülírhatja -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <!-- 768 képponttól egysoros menü, alatta gomb mögé csukódik; fixed-top: mindig fent marad -->
+    <nav class="navbar navbar-expand-md bg-dark fixed-top" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <!-- Üres alt: mellette ott a név, kétszer fölösleges felolvasni -->
+          <img src="images/logo.png" alt="" width="32" height="32">
+          Pixelpince
+        </a>
+        <!-- A data-bs-target a lenyíló doboz azonosítója: #menu -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-controls="menu" aria-expanded="false" aria-label="Menü megnyitása">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <!-- Az ms-auto a menüpontokat jobbra tolja -->
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#gallery">Gépek</a></li>
+            <li class="nav-item"><a class="nav-link" href="#prices">Árak</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cup">Bajnokság</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Fejléckép: a hátterét a style.css adja -->
+    <div class="hero text-white text-center p-5 mb-4">
+      <h1 class="display-4 fw-bold">Egy zseton, egy játék</h1>
+      <p class="lead">Retró játékterem a Kőhíd utca 12. alatti pincében.</p>
+      <a href="#gallery" class="btn btn-warning btn-lg">Nézd meg a gépeket</a>
+    </div>
+
+    <section id="gallery" class="container mb-5">
+      <h2>Gépek</h2>
+      <!-- A sor mondja meg, hány kártya fér egymás mellé: 1, 2, majd 4 -->
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <!-- h-100: egy sorban minden kártya egyforma magas -->
+          <article class="card h-100">
+            <img src="images/machine-space.jpg" alt="Kék játékgép, a képernyőjén pixeles űrlények" class="card-img-top">
+            <!-- Oszlopirányú flex, benne a gomb mt-auto margója: a gomb a kártya aljára kerül -->
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Űrkapitány <span class="badge text-bg-success">2 személyes</span></h3>
+              <p class="card-text">Lődd le a sorban ereszkedő űrlényeket!</p>
+              <a href="#prices" class="btn btn-primary mt-auto">Mennyibe kerül?</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100">
+            <img src="images/machine-jump.jpg" alt="Narancssárga játékgép, a képernyőjén létrák és banánok" class="card-img-top">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Banánugró <span class="badge text-bg-secondary">1 személyes</span></h3>
+              <p class="card-text">Szedd össze a banánt, mielőtt a majom észrevesz, és le ne ess a létráról!</p>
+              <a href="#prices" class="btn btn-primary mt-auto">Mennyibe kerül?</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100">
+            <img src="images/machine-race.jpg" alt="Lila játékgép, a képernyőjén piros autó az úton" class="card-img-top">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Neon Rali <span class="badge text-bg-success">2 személyes</span></h3>
+              <p class="card-text">Előzz, fékezz, és ne nézd a naplementét!</p>
+              <a href="#prices" class="btn btn-primary mt-auto">Mennyibe kerül?</a>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100">
+            <img src="images/machine-maze.jpg" alt="Zöld játékgép, a képernyőjén labirintus" class="card-img-top">
+            <div class="card-body d-flex flex-column">
+              <h3 class="card-title h5">Labi 8 <span class="badge text-bg-secondary">1 személyes</span></h3>
+              <p class="card-text">Egyél meg minden pöttyöt.</p>
+              <a href="#prices" class="btn btn-primary mt-auto">Mennyibe kerül?</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prices" class="container mb-5">
+      <h2>Árak</h2>
+      <div class="row g-4">
+        <div class="col-md-8">
+          <!-- Keskeny képernyőn csak a táblázat görgethető, nem az egész oldal -->
+          <div class="table-responsive">
+            <table class="table table-striped table-hover align-middle">
+              <!-- A Bootstrap a címet a táblázat alá teszi -->
+              <caption>Az árak 2027. szeptember 1-jétől érvényesek.</caption>
+              <thead class="table-dark">
+                <tr>
+                  <th>Jegy</th>
+                  <th class="text-end">Hétköznap</th>
+                  <th class="text-end">Hétvége</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1 zseton</td>
+                  <td class="text-end">200 Ft</td>
+                  <td class="text-end">200 Ft</td>
+                </tr>
+                <tr>
+                  <td>10 zseton</td>
+                  <td class="text-end">1800 Ft</td>
+                  <td class="text-end">1800 Ft</td>
+                </tr>
+                <tr>
+                  <td>Napijegy</td>
+                  <td class="text-end">3500 Ft</td>
+                  <td class="text-end">4500 Ft</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <!-- Keretes lista, az első elem kiemelve -->
+          <ul class="list-group">
+            <li class="list-group-item active">Mit hozz magaddal?</li>
+            <li class="list-group-item">jókedvet</li>
+            <li class="list-group-item">egy barátot</li>
+            <li class="list-group-item">pulóvert</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="cup" class="container mb-5">
+      <h2>Szombati bajnokság</h2>
+      <!-- Színes üzenetdoboz -->
+      <div class="alert alert-warning" role="alert">
+        A nevezés ingyenes, de csak <strong>16 hely</strong> van.
+      </div>
+      <a href="mailto:bajnoksag@pixelpince.example" class="btn btn-outline-dark">Jelentkezem</a>
+    </section>
+  </main>
+
+  <!-- Lábléc -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2027 Pixelpince</p>
+  </footer>
+
+  <!-- A Bootstrap mozgó elemeihez (menügomb) kell -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+index.html
+A böngésző címsora: Kirándulás
+
+Osztálykirándulás
+Két nap, két hely. Válassz!
+
+----
+
+places/castle.html
+A böngésző címsora: A vár
+
+Vissza a kezdőlapra
+A vár
+Szombaton délelőtt felmászunk a várhoz. A toronyban 212 lépcső van.
+Másnap: a tó
+
+----
+
+places/lake.html
+A böngésző címsora: A tó
+
+Vissza a kezdőlapra
+A tó
+Vasárnap hajóval megyünk át a túlpartra. Az ebédet mindenki magával hozza.
+Előző nap: a vár

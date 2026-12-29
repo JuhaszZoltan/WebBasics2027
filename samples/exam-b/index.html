@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- „B” feladatsor: Szárnysuhanás Lepkeház. A számok az elvárások listájára utalnak -->
+<!-- 2. elvárás: a nyelv, a következő két sorban a kódolás és a viewport -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 3. elvárás: a cím; alatta a Bootstrap -->
+  <title>Szárnysuhanás Lepkeház</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- 4. elvárás: a saját stíluslap a Bootstrap után -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <!-- 5. elvárás: a menü osztályai -->
+      <ul class="nav justify-content-center">
+        <!-- 6. elvárás: ugrás a szakaszokra, a harmadik új lapon -->
+        <li class="nav-item"><a class="nav-link" href="#species">Lepkéink</a></li>
+        <li class="nav-item"><a class="nav-link" href="#visit">Látogatás</a></li>
+        <li class="nav-item"><a class="nav-link" href="https://hu.wikipedia.org/wiki/Lepkék" target="_blank">Lepkelexikon</a></li>
+      </ul>
+    </nav>
+    <!-- 7. elvárás -->
+    <div id="banner">
+      <h1>Szárnysuhanás</h1>
+    </div>
+  </header>
+
+  <!-- 8. és 9. elvárás: konténer, bevezető, kiemelt rész -->
+  <main class="container">
+    <p class="lead text-center my-4">Trópusi lepkeház, ahol <strong>négyszáz élő lepke</strong> repked körülötted.</p>
+
+    <section id="species">
+      <h2>Lepkéink</h2>
+      <div class="row g-4">
+        <!-- 10. elvárás: 1, 768 képponttól 2, 992-től 3 kártya egy sorban -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <!-- 11. és 12. elvárás: a kártya részei, képpel és helyettesítő szöveggel -->
+          <div class="card h-100">
+            <img src="images/blue-morpho.jpg" alt="Kék szárnyú lepke leveleken" class="card-img-top">
+            <div class="card-body">
+              <h3 class="card-title">Kék morfó</h3>
+              <!-- 13. elvárás: a latin név -->
+              <p class="text-body-secondary"><em>Morpho peleides</em></p>
+              <p class="card-text">A szárnya nem festéktől kék: apró pikkelyei verik vissza így a fényt.</p>
+              <!-- 14. elvárás: zöld gomb, új lapon -->
+              <a href="https://en.wikipedia.org/wiki/Morpho_peleides" class="btn btn-success" target="_blank">Bővebben</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="images/monarch.jpg" alt="Narancssárga szárnyú lepke leveleken" class="card-img-top">
+            <div class="card-body">
+              <h3 class="card-title">Pompás királylepke</h3>
+              <p class="text-body-secondary"><em>Danaus plexippus</em></p>
+              <p class="card-text">Ősszel több ezer kilométert repül délre, hogy melegben teleljen.</p>
+              <a href="https://en.wikipedia.org/wiki/Monarch_butterfly" class="btn btn-success" target="_blank">Bővebben</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="images/owl-butterfly.jpg" alt="Barna szárnyú lepke leveleken" class="card-img-top">
+            <div class="card-body">
+              <h3 class="card-title">Bagolyszemű lepke</h3>
+              <p class="text-body-secondary"><em>Caligo memnon</em></p>
+              <p class="card-text">A szárnyán lévő nagy folt bagolyszemre emlékeztet.</p>
+              <a href="https://hu.wikipedia.org/wiki/Caligo_memnon" class="btn btn-success" target="_blank">Bővebben</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <h2>Látogatás</h2>
+      <div class="row">
+        <!-- 18. elvárás: 992 képponttól fele-fele arányban -->
+        <div class="col-lg-6">
+          <!-- 15. elvárás: csíkos táblázat címmel, fejléccel -->
+          <table class="table table-striped">
+            <caption>Nyitvatartás</caption>
+            <tr>
+              <th>Nap</th>
+              <th>Nyitás</th>
+              <th>Zárás</th>
+            </tr>
+            <tr>
+              <td>Hétfő</td>
+              <!-- 16. elvárás: összevont cella -->
+              <td colspan="2">zárva</td>
+            </tr>
+            <tr>
+              <td>Kedd–péntek</td>
+              <td>10:00</td>
+              <td>17:00</td>
+            </tr>
+            <tr>
+              <td>Hétvége</td>
+              <td>9:00</td>
+              <td>18:00</td>
+            </tr>
+          </table>
+        </div>
+        <div class="col-lg-6">
+          <h3>Házirend</h3>
+          <!-- 17. elvárás: számozott lista -->
+          <ol>
+            <li>Az ajtót mindig csukd be magad mögött!</li>
+            <li>A lepkékhez ne érj hozzá!</li>
+            <li>Kifelé menet nézd meg a hátadat is: gyakran ül rajta valaki.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 19. elvárás: csak Bootstrap-osztályok, a cím külön span-ban -->
+  <footer class="bg-dark text-white text-center p-3">
+    <p>&copy; 2027 Szárnysuhanás Lepkeház · <span class="address">Pálmaház tér 1.</span></p>
+  </footer>
+</body>
+</html>

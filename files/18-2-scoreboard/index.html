@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pontozótábla</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container py-5 text-center">
+    <h1>Csocsóbajnokság</h1>
+    <div class="row my-4">
+      <div class="col">
+        <h2>Kék</h2>
+        <p id="blue" class="display-1">0</p>
+        <button type="button" id="blue-goal" class="btn btn-primary btn-lg">Gól!</button>
+      </div>
+      <div class="col">
+        <h2>Piros</h2>
+        <p id="red" class="display-1">0</p>
+        <button type="button" id="red-goal" class="btn btn-danger btn-lg">Gól!</button>
+      </div>
+    </div>
+    <button type="button" id="reset" class="btn btn-outline-secondary">Új meccs</button>
+  </main>
+</body>
+</html>

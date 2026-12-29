@@ -1,0 +1,17 @@
+/* A 16. fejezet végállapota: navigációs sáv, fejléckép, gombok */
+
+/* A rögzített menü kiesik a sorból: ennyi helyet hagyunk neki */
+body {
+  padding-top: 56px;
+}
+
+/* Félig átlátszó fekete réteg a kép fölött, hogy a szöveg olvasható maradjon */
+.hero {
+  background: linear-gradient(rgb(0 0 0 / 60%), rgb(0 0 0 / 60%)),
+    url("images/cellar.jpg") center / cover;
+}
+
+/* Ugráskor a címsor ne kerüljön a menü alá */
+section {
+  scroll-margin-top: 72px;
+}

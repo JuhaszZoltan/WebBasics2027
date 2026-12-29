@@ -1,0 +1,14 @@
+# Rendszerfájlok
+Thumbs.db
+desktop.ini
+.DS_Store
+# Fejlesztőeszközök
+node_modules/
+.vs/
+*.user
+# A PDF és a kiadás fájljai a forrásból készülnek
+*.pdf
+/release/
+*.tmp.md
+*.tmp.html
+__pycache__/

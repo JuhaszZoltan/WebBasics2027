@@ -1,0 +1,175 @@
+/* „C” feladatsor: Kartonhajó-futam. A számok az elvárások listájára utalnak */
+
+/* 14. elvárás: nullázott margók, border-box */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 15. elvárás: a font egyben adja meg a méretet, a sormagasságot és a betűtípust */
+body {
+  color: #023047;
+  background-color: #eaf6fb;
+  font: 1rem/1.6 Tahoma, Arial, sans-serif;
+}
+
+/* 16. elvárás: a fejléc színe; a logóé és a láblécé lejjebb */
+header {
+  background-color: #023047;
+  padding: 1rem;
+  text-align: center;
+}
+
+#logo {
+  color: #ffd166;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* 17. elvárás: az inline-block miatt hat a függőleges belső margó is */
+nav a {
+  display: inline-block;
+  color: white;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+/* 18. elvárás */
+nav a:hover {
+  background-color: #219ebc;
+}
+
+/* 19. elvárás: legalább fél ablaknyi magas */
+#hero {
+  background-image: url("../images/boat-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 50vh;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+/* 20. és 27. elvárás: calc a szélességhez; a flow-root körbezárja a lebegő képet */
+section {
+  background-color: white;
+  width: calc(100% - 2rem);
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 1.5rem;
+  border-radius: 12px;
+  display: flow-root;
+}
+
+section img {
+  width: 100%;
+}
+
+h2 {
+  color: #c1121f;
+  margin-bottom: 0.5rem;
+}
+
+/* 22. elvárás: az inside miatt a jel nem csúszik a lebegő kép alá */
+ul {
+  list-style: circle inside;
+}
+
+/* 21. elvárás: összevont szegélyek, a cellákon csak alul vonal */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  font-style: italic;
+}
+
+th,
+td {
+  border-bottom: 1px solid #8ecae6;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+/* 23. elvárás */
+.award {
+  border: 2px dashed #c89b6a;
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+/* 24. elvárás: a szülő relative, hogy a címke hozzá igazodjon */
+.special {
+  position: relative;
+}
+
+.label {
+  position: absolute;
+  top: 1.5rem;
+  right: 0;
+  color: white;
+  background-color: #c1121f;
+  padding: 0.25rem 1rem;
+}
+
+/* 16. elvárás: a lábléc színei */
+footer {
+  background-color: #023047;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+footer a {
+  color: #ffd166;
+}
+
+/* 25., 26. és 28. elvárás: 768 képponttól */
+@media (min-width: 768px) {
+  #logo {
+    float: left;
+  }
+
+  header {
+    text-align: right;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  /* 26. elvárás: 40% szélesség, margó a szöveg felé */
+  .left {
+    float: left;
+    width: 40%;
+    margin-right: 1.5rem;
+  }
+
+  .right {
+    float: right;
+    width: 40%;
+    margin-left: 1.5rem;
+  }
+
+  /* 21. elvárás: a 40%-os kép mellett ennyi hely marad */
+  #race table {
+    width: 55%;
+  }
+
+  /* 28. elvárás: három oszlop, a címsor mind a hármat átfogja */
+  #awards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  #awards h2 {
+    grid-column: span 3;
+  }
+}

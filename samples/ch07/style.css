@@ -1,0 +1,36 @@
+/* A Pixelpince stíluslapja. A 7. fejezet végállapota: az első stíluslap */
+
+/* Az egész oldalra érvényes alap: szín, betű, sorköz; a többi elem ezt örökli */
+body {
+  color: #1b1b3a;
+  background-color: #fff8e7;
+}
+
+h1,
+h2 {
+  color: #7b2d8b;
+}
+
+a {
+  color: #b3401a;
+}
+
+/* Az egér alatt */
+a:hover {
+  color: #7b2d8b;
+}
+
+/* Pontszám: sötét alapon, nem törik ketté */
+.score {
+  color: white;
+  background-color: #1b1b3a;
+}
+
+/* Figyelmeztető doboz */
+.notice {
+  background-color: #ffe8a3;
+}
+
+#cup {
+  background-color: rgb(255 255 255 / 60%);
+}

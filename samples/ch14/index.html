@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- A 14. fejezet végállapota: reszponzív oldal, nyomtatás -->
+<html lang="hu">
+<head>
+  <!-- A karakterkódolás: ettől jók az ékezetes betűk -->
+  <meta charset="UTF-8">
+  <!-- Telefonon a készülék szélességéhez igazodik (14. fejezet) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixelpince – retró játékterem</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A stíluslap a head elemben van bekötve -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fejléc: logó, név, menü -->
+  <header>
+    <img src="images/logo.png" alt="A Pixelpince logója: sárga szellem" width="64" height="64">
+    <h1>Pixelpince</h1>
+    <nav>
+      <!-- A menü lista: oldalak felsorolása -->
+      <ul>
+        <li><a href="index.html">Kezdőlap</a></li>
+        <li><a href="machines.html">Gépek</a></li>
+        <li><a href="visit.html">Látogatás</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- A fő tartalom, oldalanként egy -->
+  <main>
+    <!-- A szakaszok azonosítójára a menü és a CSS is hivatkozik -->
+    <section id="welcome">
+      <h2>Mi vár odalent?</h2>
+      <p>Retró játékterem a <strong>Kőhíd utca 12.</strong> alatti pincében.
+        Egy zseton, egy joystick, és <em>megint</em> tizenkét éves vagy.</p>
+      <img src="images/cellar.jpg" alt="Téglafalú pince öt játékgéppel" width="800" height="350">
+      <p>Öt felújított játékgép, egy hűtő tele málnaszörppel,
+        és egy tábla, amelyen a heti rekordok állnak.
+        Ha versenyeznél, nézd meg <a href="#cup">a szombati bajnokságot</a>!</p>
+    </section>
+
+    <section id="news">
+      <h2>Hírek</h2>
+      <!-- A hír önmagában is érthető, ezért article -->
+      <article>
+        <img src="images/machine-pinball.jpg" alt="Kék flipperasztal" width="160" height="120" class="thumb">
+        <h3>Megérkezett a Holdfény</h3>
+        <p>Három hónapig javítottuk, most végre gurul benne a golyó.
+          Új flipperünk rekordja <span class="score">48 200 pont</span>.</p>
+      </article>
+      <article>
+        <h3>Málnaszörp-hét</h3>
+        <p>Minden tíz zsetonhoz jár egy pohár szörp, amíg el nem fogy.</p>
+      </article>
+    </section>
+
+    <section id="cup">
+      <h2>Szombati bajnokság</h2>
+      <p>Minden szombaton 18 órakor kisorsoljuk a hét gépét.
+        Aki a legtöbb pontot éri el rajta, egy hétig ingyen játszik.</p>
+      <!-- Külön elem nincs rá, ezért osztállyal ellátott div -->
+      <div class="notice">
+        <p>A nevezés ingyenes, de csak 16 hely van.</p>
+        <p>Jelentkezés: <a href="mailto:bajnoksag@pixelpince.example">bajnoksag@pixelpince.example</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lábléc -->
+  <footer>
+    <p>&copy; 2027 Pixelpince · Kőhíd utca 12.</p>
+  </footer>
+
+  <!-- A # az oldal tetejére visz -->
+  <a href="#" class="to-top">Fel</a>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- „A” feladatsor: Szikla és Kréta. A számok az elvárások listájára utalnak -->
+<!-- 2. elvárás: a nyelv, a következő két sorban a kódolás és a viewport -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 3. elvárás: a cím és a csatolt stíluslap -->
+  <title>Szikla és Kréta mászóterem</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <!-- 4. elvárás: név, alatta menü felsorolásban -->
+    <p class="logo">Szikla és Kréta</p>
+    <nav>
+      <ul>
+        <!-- 5. elvárás: ugrás a szakaszokra, a harmadik új lapon -->
+        <li><a href="#walls">Falak</a></li>
+        <li><a href="#prices">Árak</a></li>
+        <li><a href="https://hu.wikipedia.org/wiki/Falmászás" target="_blank">Mi az a falmászás?</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 6. elvárás: main, benne a walls és a prices szakasz -->
+  <main>
+    <!-- 7. elvárás: fejléckép címsorral és bekezdéssel -->
+    <div id="banner">
+      <h1>Másszunk fel a hétköznapok fölé!</h1>
+      <p>Beltéri mászóterem kezdőknek és megszállottaknak</p>
+    </div>
+
+    <section id="walls">
+      <!-- 8. elvárás: a szakasz címe h2, a kártyáké h3 -->
+      <h2>Falaink</h2>
+      <!-- 9. és 10. elvárás: három figure, képpel, helyettesítő szöveggel, aláírással -->
+      <div class="cards">
+        <figure>
+          <img src="images/bouldering.jpg" alt="Mászó egy alacsony falon, alatta kék szőnyeg">
+          <figcaption>
+            <h3>Boulder</h3>
+            <!-- 11. elvárás: em a hangsúlyos, a következő kártyán strong a fontos részhez -->
+            <p>Négy és fél méter magas fal, vastag szőnyeggel. <em>Kötél nem kell hozzá.</em></p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/rope.jpg" alt="Kötéllel biztosított mászó és a társa a magas falon">
+          <figcaption>
+            <h3>Kötél</h3>
+            <p>Tizennégy méteres fal, húsz pályával. <strong>Csak biztosítóval használható.</strong></p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/kids.jpg" alt="Két gyerek színes fogásokon mászik">
+          <figcaption>
+            <h3>Gyerekfal</h3>
+            <p>Állatformájú fogások, hatéves kortól. A szülő a földön marad.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="prices">
+      <h2>Árak</h2>
+      <!-- 12. elvárás: a cím a táblázat első eleme, a fejlécben th cellák -->
+      <table>
+        <caption>Belépők egy napra</caption>
+        <tr>
+          <th>Jegy</th>
+          <th>Hétköznap</th>
+          <th>Hétvége</th>
+        </tr>
+        <tr>
+          <td>Felnőtt</td>
+          <td>3200 Ft</td>
+          <td>3900 Ft</td>
+        </tr>
+        <tr>
+          <td>Diák</td>
+          <td>2400 Ft</td>
+          <td>2900 Ft</td>
+        </tr>
+        <tr>
+          <td>Cipőbérlés</td>
+          <!-- 13. elvárás: két oszlopot átfogó cella, ezért itt eggyel kevesebb td van -->
+          <td colspan="2">900 Ft</td>
+        </tr>
+      </table>
+
+      <!-- 14. elvárás: háromelemű felsorolás -->
+      <h3>Mit hozz magaddal?</h3>
+      <ul>
+        <li>kényelmes ruhát</li>
+        <li>váltócipőt</li>
+        <li>egy palack vizet</li>
+      </ul>
+
+      <!-- 15. elvárás: a div és benne a span osztálya -->
+      <div class="warning">
+        <p>Gyűrűt, órát, karkötőt mászás előtt vegyél le! <span class="important">Beakadhat.</span></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 16. elvárás: a &copy; a szerzői jogi jel -->
+  <footer>
+    <p>&copy; 2027 Szikla és Kréta · Malom köz 3.</p>
+  </footer>
+</body>
+</html>

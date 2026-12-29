@@ -1,0 +1,95 @@
+/* A Pixelpince stíluslapja. A 8. fejezet végállapota: betűk, szövegformázás */
+
+/* Az egész oldalra érvényes alap: szín, betű, sorköz; a többi elem ezt örökli */
+body {
+  color: #1b1b3a;
+  background-color: #fff8e7;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  color: #7b2d8b;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: #b3401a;
+}
+
+/* Az egér alatt */
+a:hover {
+  color: #7b2d8b;
+  text-decoration: none;
+}
+
+/* A fejléc sötét sávja */
+header {
+  text-align: center;
+}
+
+/* A menü lista, de jelek és behúzás nélkül */
+nav ul {
+  list-style: none;
+}
+
+/* A menü linkjei */
+nav a {
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+figcaption,
+caption {
+  font-size: 0.9em;
+  font-style: italic;
+}
+
+/* A lábléc apróbb betűs, középre zárt */
+footer {
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* Pontszám: sötét alapon, nem törik ketté */
+.score {
+  color: white;
+  background-color: #1b1b3a;
+  font-family: Consolas, Menlo, monospace;
+  white-space: nowrap;
+}
+
+/* Figyelmeztető doboz */
+.notice {
+  background-color: #ffe8a3;
+}
+
+#cup {
+  background-color: rgb(255 255 255 / 60%);
+}
+
+/* Csak a külső lista, a benne lévőre nem hat */
+#bring > ul {
+  list-style-type: square;
+}

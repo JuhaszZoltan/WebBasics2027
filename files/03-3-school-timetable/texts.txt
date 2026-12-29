@@ -1,0 +1,10 @@
+A böngésző címsora: Órarend
+
+A 9. K órarendje
+Hétfőtől szerdáig
+Óra | Hétfő | Kedd | Szerda
+1. | matematika | webszerkesztés | angol
+2. | történelem | fizika
+3. | programozás | irodalom | matematika
+4. | angol | testnevelés
+5. | közös ebéd

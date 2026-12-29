@@ -1,0 +1,154 @@
+/* „A” feladatsor: Szikla és Kréta. A számok az elvárások listájára utalnak */
+
+/* 18. elvárás: nullázott margók, border-box */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 19. elvárás: színek, betűtípus tartalékkal, sormagasság */
+body {
+  color: #22333b;
+  background-color: #f5efe6;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* 20. elvárás: a fejléc háttere, alatta a logó */
+header {
+  background-color: #22333b;
+  padding: 15px;
+  text-align: center;
+}
+
+.logo {
+  color: #ffca3a;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* 21. elvárás: a felsorolásjel a listán tűnik el, a többi a linkeken */
+nav ul {
+  list-style-type: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+/* 22. elvárás */
+nav a:hover {
+  color: #ffca3a;
+}
+
+/* 23. elvárás: a kép útja a css mappából indul, ezért kell a ../ */
+#banner {
+  background-image: url("../images/climbing-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+/* 23. elvárás: az áttetsző háttér a szövegre kerül, különben eltakarná a képet */
+#banner h1,
+#banner p {
+  color: white;
+  background-color: rgba(34, 51, 59, 0.8);
+  padding: 10px;
+}
+
+/* 24. elvárás: az auto margó teszi középre */
+section {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+/* 25. elvárás; az overflow a kép sarkait is lekerekíti */
+figure {
+  background-color: white;
+  border: 1px solid #c6ac8f;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+/* 26. elvárás */
+figure img {
+  display: block;
+  width: 100%;
+}
+
+figcaption {
+  padding: 15px;
+}
+
+/* 27. elvárás: összevont szegélyek, lejjebb a fejléc színe */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #c6ac8f;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #ffca3a;
+}
+
+#prices ul {
+  list-style-type: square;
+  padding-left: 25px;
+}
+
+/* 28. elvárás: csak a háttér áttetsző, ezért rgba és nem opacity */
+.warning {
+  background-color: rgba(255, 89, 94, 0.2);
+  border-left: 5px solid #ff595e;
+  margin-top: 20px;
+  padding: 15px;
+}
+
+.important {
+  font-weight: bold;
+}
+
+footer {
+  color: white;
+  background-color: #22333b;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 29. elvárás: 768 képponttól egymás mellett, egyforma szélesen */
+@media (min-width: 768px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 20px;
+  }
+
+  .cards {
+    display: flex;
+    gap: 20px;
+  }
+
+  .cards figure {
+    flex: 1;
+  }
+}

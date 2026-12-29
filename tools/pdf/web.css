@@ -1,0 +1,28 @@
+/* A webes jegyzet saját szabályai, a notes.css után töltődik. */
+/* Borító: egy kép a mintaoldalról */
+.cover-shots { margin-top: 14pt; }
+.cover-shots p { margin: 0; }
+.cover-shots img { width: 100%; border-radius: 4pt; border: 0.6pt solid var(--line); }
+.cover .cover-title { margin-top: 70pt; }
+/* Képek: legfeljebb kétharmad oldal magasak */
+figure img { max-width: 84%; max-height: 150mm; border-radius: 2pt; }
+figure img.shot { max-width: 76%; max-height: 72mm; border: 0.5pt solid #b9c0ca; }
+figure img.shot.tall { max-height: 106mm; }
+/* Az önálló feladatok képe kisebb: csak az eredményt mutatja */
+figure img.shot.task { max-width: 54%; max-height: 50mm; }
+/* A feladatok címe nem maradhat egyedül a lap alján */
+.keep.head:has(> h2:last-child), .keep.head > h2:last-child, h2:has(+ h3) { break-after: avoid; }
+/* A több kódblokkos lépés két oldalra törhet, de a szövege a kódjával marad. */
+li:has(> div.sourceCode), li:has(> pre) { break-inside: auto; }
+li > p:has(+ div.sourceCode), li > p:has(+ pre) { break-inside: avoid; }
+p code, li code, td code, blockquote code { white-space: normal; overflow-wrap: anywhere; }
+pre code, li pre code, blockquote pre code { white-space: pre-wrap; }
+li { margin: 1.2pt 0; }
+td { padding-top: 2.7pt; padding-bottom: 2.7pt; }
+h2 { margin-top: 13pt; }
+
+/* az „Ellenőrizd” listák négyzetei ne lógjanak ki a szedéstükörből */
+ul.task-list { margin-left: 3pt; }
+
+/* A rövid szakasz (például az „Új fogalmak” táblázata) elválhat a következőtől: különben fél oldal maradna üresen. */
+.keep.head, .keep.head > :last-child { break-after: auto; }

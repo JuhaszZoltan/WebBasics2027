@@ -1,0 +1,15 @@
+A böngésző címsora: Hetes – kockajáték
+
+Hetes
+Kockajáték két játékosnak, két kockával. Egy menet öt perc.
+Előkészület
+Mindketten 20 ponttal indultok. A fiatalabb kezd.
+Egy kör
+Dobás
+Dobj a két kockával, és add össze a számokat.
+Értékelés
+Ha az összeg < 7, a hiányzó pontokat levonod magadtól.
+Ha az összeg > 7, a többletet az ellenfeledtől vonod le.
+Ha pontosan 7, újra dobhatsz.
+A játék vége
+Az veszít, akinek elfogy a pontja.

@@ -1,0 +1,62 @@
+/* „B” feladatsor: Szárnysuhanás Lepkeház. A számok az elvárások listájára utalnak */
+
+/* 21. elvárás: az oldal és a menü háttere */
+body {
+  background-color: #f1f8f4;
+}
+
+nav {
+  background-color: #1b4332;
+}
+
+/* 22. elvárás: a nav a kevés volna, a Bootstrap .nav-link osztálya erősebb nála */
+nav a.nav-link {
+  color: white;
+}
+
+nav a.nav-link:hover {
+  color: #ffb703;
+}
+
+/* 23. és 24. elvárás: háttérkép; a flex mindkét irányban középre teszi a címet */
+#banner {
+  background: url("../images/butterfly-hero.jpg") no-repeat center / cover;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 25. elvárás: áttetsző háttér, ritkított nagybetűk */
+h1 {
+  color: white;
+  background-color: rgba(27, 67, 50, 0.7);
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  padding: 10px 20px;
+  text-transform: uppercase;
+}
+
+/* 26. elvárás */
+h2 {
+  color: #2d6a4f;
+  border-bottom: 3px solid #ffb703;
+  margin: 30px 0 20px;
+}
+
+/* 27. elvárás */
+.card {
+  border: 2px solid #52b788;
+}
+
+/* 28. elvárás: a cím nem törhet két sorba */
+.address {
+  white-space: nowrap;
+}
+
+/* 29. elvárás: az 1.5rem az alap, ez felülírja */
+@media (min-width: 992px) {
+  h1 {
+    font-size: 4rem;
+  }
+}

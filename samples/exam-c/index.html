@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- „C” feladatsor: Kartonhajó-futam. A számok az elvárások listájára utalnak -->
+<!-- 2. elvárás: a nyelv, lejjebb a kódolás, a viewport és a cím -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kartonhajó-futam</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <!-- 3. elvárás: logó és menü -->
+    <p id="logo">Kartonhajó-futam</p>
+    <nav>
+      <a href="#build">Építés</a>
+      <a href="#race">Futam</a>
+      <a href="#awards">Díjak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 4. elvárás -->
+    <div id="hero">
+      <h1>Karton, ragasztószalag, bátorság</h1>
+      <p>Építs hajót kartonból, és evezz át vele a tavon!</p>
+    </div>
+
+    <!-- 5. elvárás: három szakasz, mindegyikben h2 -->
+    <section id="build">
+      <!-- 6. elvárás: a kép a szakasz elején áll, hogy a szöveg körbefolyhassa -->
+      <img src="images/building.jpg" alt="Kartondobozok, ragasztószalag és egy félkész hajó" class="left">
+      <h2>Építés</h2>
+      <!-- 7. elvárás: strong, a lista után em -->
+      <p>A csapatok <strong>két óra alatt</strong> készítik el a hajójukat. Használható:</p>
+      <!-- 8. elvárás -->
+      <ul>
+        <li>hullámkarton</li>
+        <li>ragasztószalag</li>
+        <li>olló, ceruza, vonalzó</li>
+      </ul>
+      <p><em>Fa, fém és műanyag flakon nem.</em></p>
+    </section>
+
+    <section id="race">
+      <img src="images/race.jpg" alt="Két kartonhajó verseng a tavon" class="right">
+      <h2>Futam</h2>
+      <p>A pálya kétszer nyolcvan méter, a bója megkerülésével.</p>
+      <!-- 9. elvárás: cím és fejlécsor -->
+      <table>
+        <caption>A nap menete</caption>
+        <tr>
+          <th>Időpont</th>
+          <th>Program</th>
+        </tr>
+        <tr>
+          <td>9:00–11:00</td>
+          <td>hajóépítés</td>
+        </tr>
+        <tr>
+          <td>11:30</td>
+          <td>vízre bocsátás</td>
+        </tr>
+        <tr>
+          <td>12:00–14:00</td>
+          <td>futamok</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="awards">
+      <h2>Díjak</h2>
+      <!-- 10. elvárás -->
+      <div class="award">
+        <h3>Leggyorsabb</h3>
+        <p>Aki elsőként ér partot.</p>
+      </div>
+      <div class="award">
+        <h3>Legszebb</h3>
+        <p>A nézők szavazata dönti el.</p>
+      </div>
+      <!-- 11. elvárás: két osztály egy elemen, szóközzel elválasztva -->
+      <figure class="award special">
+        <img src="images/sinking.jpg" alt="Orral lefelé süllyedő kartonhajó">
+        <figcaption>Titanic-díj a leglátványosabb süllyedésért
+          <span class="label">A közönség kedvence</span>
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- 12. elvárás: levél és új lapon nyíló hivatkozás -->
+  <footer>
+    <p>Nevezés: <a href="mailto:nevezes@kartonhajo.example">nevezes@kartonhajo.example</a></p>
+    <p>A verseny szabályai: <a href="https://en.wikipedia.org/wiki/Cardboard_boat_race" target="_blank">Wikipedia</a></p>
+  </footer>
+</body>
+</html>

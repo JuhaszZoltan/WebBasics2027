@@ -1,0 +1,11 @@
+/* Csak az van itt, amire nincs Bootstrap-osztály */
+
+/* A Bootstrap után töltődik be, ezért felülírhatja */
+body {
+  background-color: #fff8e7;
+}
+
+h1,
+h2 {
+  color: #7b2d8b;
+}

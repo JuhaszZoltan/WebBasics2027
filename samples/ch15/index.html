@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- A 15. fejezet végállapota: Bootstrap-rács, segédosztályok -->
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixelpince – retró játékterem</title>
+  <link rel="icon" href="images/logo.png">
+  <!-- A Bootstrap stíluslapja; az integrity a fájl ujjlenyomata -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- A saját stíluslap a Bootstrap után jön, így felülírhatja -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fejléc csak segédosztályokkal -->
+  <header class="container py-3">
+    <h1 class="display-5 fw-bold text-center text-md-start">Pixelpince</h1>
+    <p class="lead text-center text-md-start">Retró játékterem a Kőhíd utca 12. alatti pincében.</p>
+  </header>
+
+  <main class="container">
+    <img src="images/cellar.jpg" alt="Téglafalú pince öt játékgéppel" class="img-fluid rounded mb-4">
+
+    <section id="news" class="mb-4">
+      <h2>Hírek</h2>
+      <div class="row g-4">
+        <article class="col-12 col-md-8">
+          <h3>Megérkezett a Holdfény</h3>
+          <div class="row">
+            <div class="col-4">
+              <img src="images/machine-pinball.jpg" alt="Kék flipperasztal" class="img-fluid rounded">
+            </div>
+            <div class="col-8">
+              <p>Három hónapig javítottuk, most végre gurul benne a golyó.</p>
+              <p>A rekordja <strong>48 200 pont</strong>.</p>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-4">
+          <h3>Málnaszörp-hét</h3>
+          <p>Minden tíz zsetonhoz jár egy pohár szörp, amíg el nem fogy.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Telefonon kettesével (col-6), 992 képponttól négyesével (col-lg-3) -->
+    <section id="gallery">
+      <h2>Gépek</h2>
+      <div class="row g-3">
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-space.jpg" alt="Kék játékgép, a képernyőjén pixeles űrlények" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Űrkapitány</figcaption>
+        </figure>
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-jump.jpg" alt="Narancssárga játékgép, a képernyőjén létrák és banánok" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Banánugró</figcaption>
+        </figure>
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-race.jpg" alt="Lila játékgép, a képernyőjén piros autó az úton" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Neon Rali</figcaption>
+        </figure>
+        <figure class="col-6 col-lg-3">
+          <img src="images/machine-maze.jpg" alt="Zöld játékgép, a képernyőjén labirintus" class="img-fluid rounded">
+          <figcaption class="text-body-secondary">Labi 8</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lábléc -->
+  <footer class="container-fluid bg-dark text-white text-center py-3 mt-4">
+    <p class="mb-0">&copy; 2027 Pixelpince</p>
+  </footer>
+
+  <!-- A Bootstrap mozgó elemeihez (menügomb) kell -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
